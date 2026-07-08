@@ -26,7 +26,7 @@ export function Footer() {
     <footer className="border-t border-primary-100 bg-primary text-primary-100 dark:border-white/10">
       <div className="container grid grid-cols-1 gap-12 py-16 sm:grid-cols-2 lg:grid-cols-5">
         <div className="sm:col-span-2 lg:col-span-2">
-          <Image src="/images/logo-light.svg" alt={siteConfig.name} width={170} height={38} className="h-9 w-auto" />
+          <Image src="/images/logo-light.svg" alt={siteConfig.name} width={200} height={40} className="h-9 w-auto" />
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-primary-300">
             {siteConfig.description}
           </p>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
-  <rect width="40" height="40" y="4" rx="10" fill="#3B82F6"/>
-  <path d="M11 16H29L13 32H29" stroke="#0B1220" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="29" cy="16" r="2.2" fill="#0B1220"/>
-  <circle cx="11" cy="32" r="2.2" fill="#0B1220"/>
-  <text x="52" y="24" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Zwift</text>
-  <text x="52" y="40" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="500" letter-spacing="1.5" fill="#38BDF8">SOLUTIONS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160" fill="none">
+  <g transform="translate(15,16) scale(0.85)">
+    <path d="M94,0 L120,0 L60,150 L34,150 Z" fill="#B8FBFF"/>
+    <path d="M132,0 L158,0 L98,150 L72,150 Z" fill="#57E0EA"/>
+    <path d="M170,0 L196,0 L136,150 L110,150 Z" fill="#22B8C8"/>
+  </g>
+  <text x="235" y="103" font-family="Space Grotesk, sans-serif" font-size="64" font-weight="700" fill="#6EEBF0">Zwift Solutions</text>
 </svg>

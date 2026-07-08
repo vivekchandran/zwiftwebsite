@@ -17,8 +17,11 @@
     <line x1="150" y1="0" x2="150" y2="630"/>
     <line x1="1050" y1="0" x2="1050" y2="630"/>
   </g>
-  <rect x="90" y="90" width="72" height="72" rx="18" fill="#3B82F6"/>
-  <path d="M110 116H142L118 144H142" stroke="#0B1220" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(90,85) scale(0.4)">
+    <path d="M94,0 L120,0 L60,150 L34,150 Z" fill="#AEFAFE"/>
+    <path d="M132,0 L158,0 L98,150 L72,150 Z" fill="#49D9E3"/>
+    <path d="M170,0 L196,0 L136,150 L110,150 Z" fill="#1AA6B6"/>
+  </g>
   <text x="90" y="260" font-family="Space Grotesk, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">Zwift Solutions</text>
   <text x="90" y="320" font-family="Inter, sans-serif" font-size="26" fill="#93C5FD">Intelligent Security &amp; Enterprise Networking Infrastructure</text>
   <text x="90" y="370" font-family="Inter, sans-serif" font-size="20" fill="#7DD3FC">India · Saudi Arabia</text>

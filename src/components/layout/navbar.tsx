@@ -40,16 +40,16 @@ export function Navbar() {
           <Image
             src="/images/logo-light.svg"
             alt={siteConfig.name}
-            width={160}
-            height={36}
+            width={200}
+            height={40}
             className="hidden h-9 w-auto dark:block"
             priority
           />
           <Image
             src="/images/logo.svg"
             alt={siteConfig.name}
-            width={160}
-            height={36}
+            width={200}
+            height={40}
             className="h-9 w-auto dark:hidden"
             priority
           />

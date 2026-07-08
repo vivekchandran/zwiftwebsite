@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <g stroke="#ffffff" stroke-opacity="0.10" stroke-width="1">
+    <line x1="0" y1="0" x2="800" y2="0"/>
+    <line x1="0" y1="60" x2="800" y2="60"/>
+    <line x1="0" y1="120" x2="800" y2="120"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="240" x2="800" y2="240"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="0" y1="420" x2="800" y2="420"/>
+    <line x1="0" y1="480" x2="800" y2="480"/>
+    <line x1="0" y1="540" x2="800" y2="540"/>
+    <line x1="0" y1="0" x2="0" y2="600"/>
+    <line x1="68" y1="0" x2="68" y2="600"/>
+    <line x1="136" y1="0" x2="136" y2="600"/>
+    <line x1="204" y1="0" x2="204" y2="600"/>
+    <line x1="272" y1="0" x2="272" y2="600"/>
+    <line x1="340" y1="0" x2="340" y2="600"/>
+    <line x1="408" y1="0" x2="408" y2="600"/>
+    <line x1="476" y1="0" x2="476" y2="600"/>
+    <line x1="544" y1="0" x2="544" y2="600"/>
+    <line x1="612" y1="0" x2="612" y2="600"/>
+    <line x1="680" y1="0" x2="680" y2="600"/>
+    <line x1="748" y1="0" x2="748" y2="600"/>
+  </g>
+  <circle cx="600" cy="150" r="160" fill="#38BDF8" fill-opacity="0.14"/>
+  <circle cx="160" cy="470" r="120" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="60" y="480" width="320" height="60" rx="12" fill="#0B1220" fill-opacity="0.55"/>
+  <text x="80" y="518" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Field Engineering Team</text>
+</svg>

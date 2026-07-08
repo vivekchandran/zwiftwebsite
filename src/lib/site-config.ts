@@ -1,0 +1,72 @@
+export const siteConfig = {
+  name: "Zwift Solutions Pvt. Ltd.",
+  shortName: "Zwift Solutions",
+  tagline: "Building Intelligent Security & Enterprise Networking Infrastructure.",
+  description:
+    "Zwift Solutions designs, deploys and maintains intelligent surveillance, enterprise networking and physical security infrastructure for businesses across India and Saudi Arabia.",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.zwiftsolutions.com",
+  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919999999999",
+  phone: process.env.NEXT_PUBLIC_PHONE_NUMBER || "+91 99999 99999",
+  phoneHref: (process.env.NEXT_PUBLIC_PHONE_NUMBER || "+919999999999").replace(/\s+/g, ""),
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@zwiftsolutions.com",
+  founded: 2011,
+  locations: [
+    {
+      city: "Trivandrum",
+      country: "India",
+      countryCode: "IN",
+      address: "Zwift Solutions, Technopark Phase III, Trivandrum, Kerala 695581",
+      isHQ: true,
+      lat: 8.5565,
+      lng: 76.8811,
+    },
+    {
+      city: "Kochi",
+      country: "India",
+      countryCode: "IN",
+      address: "Zwift Solutions, Infopark Campus, Kochi, Kerala 682042",
+      isHQ: false,
+      lat: 10.0093,
+      lng: 76.3606,
+    },
+    {
+      city: "Bangalore",
+      country: "India",
+      countryCode: "IN",
+      address: "Zwift Solutions, Outer Ring Road, Bengaluru, Karnataka 560103",
+      isHQ: false,
+      lat: 12.9352,
+      lng: 77.6245,
+    },
+    {
+      city: "Riyadh",
+      country: "Saudi Arabia",
+      countryCode: "SA",
+      address: "Zwift Solutions, King Fahd Road, Riyadh, Saudi Arabia",
+      isHQ: false,
+      lat: 24.7136,
+      lng: 46.6753,
+    },
+  ],
+  social: {
+    linkedin: "https://www.linkedin.com/company/zwift-solutions",
+  },
+  businessHours: {
+    weekdays: "Sun – Thu: 9:00 AM – 6:30 PM (Saudi) · Mon – Sat: 9:00 AM – 6:30 PM (India)",
+    support: "Technical support desk: 24×7, all days",
+  },
+  nav: [
+    { label: "Home", href: "/" },
+    { label: "About", href: "/about" },
+    { label: "Solutions", href: "/solutions" },
+    { label: "Industries", href: "/industries" },
+    { label: "Projects", href: "/projects" },
+    { label: "Clients", href: "/clients" },
+    { label: "Gallery", href: "/gallery" },
+    { label: "Careers", href: "/careers" },
+    { label: "Blog", href: "/blog" },
+    { label: "Contact", href: "/contact" },
+  ],
+};
+
+export type SiteConfig = typeof siteConfig;
